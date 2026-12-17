@@ -4,7 +4,7 @@
 
 Three vehicle categories share a single card layout. Each panel pairs an icon and description with a call to action.
 
-[![Three-column vehicle cards homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/3-column-preview-card-component.jpg)](https://keoramets.github.io/3-column-preview-card-component/)
+[![Three-column vehicle cards homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/3-column-preview-card-component.jpg)](https://keoramets.github.io/3-column-preview-card-component/)
 
 ## Try it
 
